@@ -245,14 +245,17 @@ uvicorn app.main:app --host 0.0.0.0 --port $PORT
 
 ## Screenshots
 
-Add screenshots after deployment:
+Login page:
 
-```text
-screenshots/login.png
-screenshots/dashboard.png
-screenshots/task-form.png
-screenshots/mobile-view.png
-```
+![Login page](screenshots/login.png)
+
+Dashboard overview:
+
+![Dashboard overview](screenshots/dashboard-overview.png)
+
+Task form and task list:
+
+![Task form and task list](screenshots/dashboard-task-form.png)
 
 ## Future Enhancements
 

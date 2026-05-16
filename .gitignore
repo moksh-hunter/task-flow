@@ -55,11 +55,5 @@ docs/
 Thumbs.db
 desktop.ini
 
-# Screenshots and local media captures
-screenshots/
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.webp
+# Local media captures
 *.mp4
